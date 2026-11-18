@@ -1,9 +1,10 @@
+
 <?php
 
 $host = "localhost";
 $dbname = "skillbridge_db";
 $username = "root";
-$password = "";
+$password = ""; // Default XAMPP password is usually empty
 
 try {
 
@@ -18,11 +19,17 @@ try {
         PDO::ERRMODE_EXCEPTION
     );
 
-    echo "Database Connected Successfully!";
+    $conn->setAttribute(
+        PDO::ATTR_DEFAULT_FETCH_MODE,
+        PDO::FETCH_ASSOC
+    );
 
 } catch (PDOException $e) {
 
-    die("Database Connection Failed!");
+    error_log("Database Connection Error: " . $e->getMessage());
+
+    die("Database connection failed. Please check your database settings.");
 
 }
+
 ?>

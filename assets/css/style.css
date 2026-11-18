@@ -1,30 +1,125 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+
+/* General styles */
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f7fc;
+    background-color: #ffffff;
     color: #24324a;
-    padding: 40px;
+    margin: 0;
 }
 
-h1 {
-    color: #2563eb;
-    margin-bottom: 15px;
+/* Navigation */
+
+.navbar-brand {
+    color: #173b73 !important;
+    font-size: 25px;
 }
 
-p {
+.nav-link {
+    font-weight: 500;
+    color: #333 !important;
+}
+
+.nav-link:hover {
+    color: #2563eb !important;
+}
+
+/* Hero section */
+
+.hero-section {
+    background: linear-gradient(135deg, #173b73, #2563eb);
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
     margin-bottom: 20px;
 }
 
-button {
-    background-color: #2563eb;
+.hero-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    max-width: 650px;
+    margin: auto;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 14px;
+}
+
+/* Section headings */
+
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    color: #173b73;
+}
+
+/* Category cards */
+
+.category-card {
+    background: #f4f7fc;
+    padding: 25px 15px;
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.category-card h5 {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* How it works */
+
+.how-section {
+    background: #f4f7fc;
+}
+
+.step-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    height: 100%;
+    text-align: center;
+}
+
+.step-card h3 {
+    color: #2563eb;
+    font-size: 35px;
+}
+
+/* Footer */
+
+.footer {
+    background: #173b73;
     color: white;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 6px;
-    cursor: pointer;
+    padding: 35px 15px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
 }
