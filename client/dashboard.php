@@ -79,6 +79,14 @@ if (
     </a>
 
 </div>
+<div class="card shadow p-3">
+    <h5>Post a Job</h5>
+    <p>Create a new freelance job.</p>
+
+    <a href="post_job.php" class="btn btn-primary">
+        Post a Job
+    </a>
+</div>
 
 </body>
 </html>

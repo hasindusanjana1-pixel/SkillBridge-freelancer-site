@@ -80,5 +80,14 @@ if (
 
 </div>
 
+<div class="card shadow p-3">
+    <h5>Find Jobs</h5>
+    <p>Explore available freelance jobs.</p>
+
+    <a href="find_jobs.php" class="btn btn-primary">
+        Find Jobs
+    </a>
+</div>
+
 </body>
 </html>
