@@ -1,0 +1,1 @@
+<?php require '../includes/functions.php';require_role('client');require '../includes/header.php';?><h2>Payments</h2><div class="alert alert-warning">Demo placeholder only. No real payment is processed. Add a hosted payment gateway and verify server-side webhooks before handling real money.</div><?php require '../includes/footer.php';?>

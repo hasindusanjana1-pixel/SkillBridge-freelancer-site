@@ -1,0 +1,1 @@
+<?php require '../config/database.php';require '../includes/functions.php';require_role('admin');$u=$conn->query('SELECT COUNT(*) FROM users')->fetchColumn();$j=$conn->query('SELECT COUNT(*) FROM jobs')->fetchColumn();require '../includes/header.php';?><h2>Admin Dashboard</h2><p>Users: <?=$u?></p><p>Jobs: <?=$j?></p><?php require '../includes/footer.php';?>
